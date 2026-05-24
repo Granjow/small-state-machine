@@ -16,6 +16,7 @@
   "keywords": [
     "state",
     "state machine",
+    "fsm",
     "machine"
   ],
   "author": "Simon A. Eugster <simon.eu@gmail.com>",
