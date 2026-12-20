@@ -40,6 +40,8 @@ machine.fire( Triggers.makeClouds );
 
 ## Changelog
 
+* **v4.2.2** (2026-12-20)
+  * Fixed: Dev dependencies updated to fix vulnerabilities
 * **v4.2.1** (2026-02-03)
   * Added: `SmallStateDescription.describe('I am a state')` adds a text description to states
   * Changed: Dependencies updated
